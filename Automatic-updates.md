@@ -1,6 +1,4 @@
-# Automatic Updates using Paq
-
-If you want to update your packages every so often automatically, you could use Lua to check the time on startup and if some period of time has passed, run `Paq.update()`.
+If you want to update your packages automatically every so often, you could use Lua to check the time on startup and if some period of time has passed, run `Paq.update()`.
 
 ```lua
 vim.cmd 'packadd! paq-nvim'
