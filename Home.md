@@ -3,4 +3,4 @@ Welcome to the paq-nvim wiki!
 This wiki can be used to show things you can do with Lua and Neovim to extend Paq's functionality.
 
 
-- Update packages automatically periodically [link](auto-updates)
+- Update packages automatically periodically [link](Automatic updates)
