@@ -21,7 +21,7 @@ Looking for Neovim plugins? [awesome-neovim](https://github.com/rockerBOO/awesom
 
 > What's the difference between a package and a plugin?
 
-A Vim package can contain one or more plugins. This isn't very common, so you can ignore the disctintion. Paq and related docs use the term _package_ to emphasize that it is using the built-in packages feature.
+A Vim package can contain one or more plugins. This isn't very common, so you can ignore the distinction. Paq and related docs use the term _package_ to emphasize that it is using the built-in packages feature.
 
 
 ## TODOs
