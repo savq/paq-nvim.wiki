@@ -25,5 +25,5 @@ LOC counted with [Tokei](https://github.com/XAMPPRocky/tokei) on 2021-01-27.
 | Packer   | NA      | 2876 | Lua  |
 | Paq      | 0.4.1   |  125 | Lua  |
 | Pathogen | 2.4     |  233 | VimL |
-| Minpac   | 3.0     | 2041 | VimL |
+| Minpac   | 3.0     | 1335 | VimL |
 | Vim-plug | 0.10.0  | 2556 | VimL |
