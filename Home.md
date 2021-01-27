@@ -12,7 +12,7 @@ This wiki can be used to show things you can do with Lua and Neovim to extend Pa
 
 ## Related Projects
 
-* [Comparison with Packer.nvim and other package managers](Comparisons)
+* [Comparison with Packer.nvim](Comparisons)
 
 Looking for Neovim plugins? [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) has a growing list of plugins that use Neovim specific features.
 
