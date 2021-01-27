@@ -8,11 +8,11 @@ This wiki can be used to show things you can do with Lua and Neovim to extend Pa
 ## How tos
 
 * [Update packages automatically and periodically](Automatic-updates)
-* [Migrating from other package managers](migration)
+* [Migrating from other package managers](Migration)
 
 ## Related Projects
 
-* [Comparison with Packer.nvim](comparisons)
+* [Comparison with Packer.nvim](Comparisons)
 
 Looking for Neovim plugins? [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) has a growing list of plugins that use Neovim specific features.
 
