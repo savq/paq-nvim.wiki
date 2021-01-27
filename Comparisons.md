@@ -6,7 +6,7 @@ Like Paq, it's written in Lua and takes advantage of modern Neovim features, alt
 Paq aims at being a simple wrapper. It was written in Lua to have a very small and concise implementation.
 Paq is not about optimizations nor edge cases.
 
-Packer.nvim is focused on prividing a complete package manager.
+Packer is focused on prividing a complete package manager.
 It was written in Lua to allow for features (and performance) that would simply be too hard to get with VimL;
 and it has a lot of features, including dependency resolution and luarocks support.
 
