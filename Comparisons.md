@@ -7,8 +7,8 @@ Paq aims at being a simple wrapper. It was written in Lua to have a very small a
 Paq is not about optimizations nor edge cases.
 
 Packer is focused on prividing a complete package manager.
-It was written in Lua to allow for features (and performance) that would simply be too hard to get with VimL;
-and it has a lot of features, including dependency resolution and luarocks support.
+It was written in Lua to allow for features (and performance) that would simply be too hard to get with VimL.
+It has a lot of features, including dependency resolution and luarocks support.
 
 As far as I know, Paq is the smallest package manager, and Packer the most complete. Both in Vim and Neovim ecosystems.
 If you only use your package manager for cloning things from GitHub, both Paq and Packer will work fine.
