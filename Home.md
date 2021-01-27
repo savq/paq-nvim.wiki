@@ -1,6 +1,6 @@
 Welcome to the paq-nvim wiki!
 
-This wiki can be used to show things you can do with Lua and Neovim to extend Paq's functionality. Things that aren't strictly related to the usage of Paq, and therefore aren't included in the main docs (`:h paq-nvim`).
+This wiki can be used to show things you can do with Lua and Neovim to extend Paq's functionality, and also things that aren't strictly related to the usage of Paq, and therefore aren't included in the main docs (`:h paq-nvim`).
 
 
 
