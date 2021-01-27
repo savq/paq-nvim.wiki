@@ -14,7 +14,7 @@ As far as I know, Paq is the smallest package manager, and Packer the most compl
 If you only use your package manager for cloning things from GitHub, both Paq and Packer will work fine.
 If you need very specific configuration options, Packer might be a better choice.
 
-
+You can also read a comparison and migration guide from Vim-plug and Minpac [here](Migration).
 
 ## Plugin manager sizes
 
