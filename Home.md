@@ -17,5 +17,12 @@ This wiki can be used to show things you can do with Lua and Neovim to extend Pa
 Looking for Neovim plugins? [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) has a growing list of plugins that use Neovim specific features.
 
 
-### TODOs
+## QA
+
+> What's the difference between a package and a plugin?
+
+A Vim package can contain one or more plugins. This isn't very common, so you can ignore the disctintion. Paq and related docs use the term _package_ to emphasize that it is using the built-in packages feature.
+
+
+## TODOs
 - Add section on lazy loading using autocmds (when [Lua autocmds](https://github.com/neovim/neovim/pull/12378) gets merged)
