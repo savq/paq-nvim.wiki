@@ -16,7 +16,7 @@ If you need very specific configuration options, Packer might be a better choice
 
 
 
-## Plugin manager sizes
+## Package manager sizes
 
 LOC counted with [Tokei](https://github.com/XAMPPRocky/tokei) on 2021-01-27.
 
