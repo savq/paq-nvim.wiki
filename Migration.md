@@ -33,7 +33,7 @@ Would be written in a lua file like this:
     -- Lua + Paq
     vim.cmd['packadd paq-nvim']
     local paq = require'paq-nvim'.paq
-    paq{'paq-nvim', opt=true}
+    paq {'paq-nvim', opt=true}
 
     paq {'neoclide/coc.nvim', branch='release'}
 ```
