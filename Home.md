@@ -24,5 +24,11 @@ Looking for Neovim plugins? [awesome-neovim](https://github.com/rockerBOO/awesom
 A Vim package can contain one or more plugins. This isn't very common, so you can ignore the distinction. Paq and related docs use the term _package_ to emphasize that it is using the built-in packages feature.
 
 
+## Around the Web
+
+- [Neovim 0.5 features and the switch to init.lua](https://oroques.dev/notes/neovim-init/)
+- [Configuring Neovim using Lua](https://icyphox.sh/blog/nvim-lua/)
+
+
 ## TODOs
 - Add section on lazy loading using autocmds (when [Lua autocmds](https://github.com/neovim/neovim/pull/12378) gets merged)
