@@ -3,10 +3,10 @@ and prefer simple packages that extend, rather than replace, Nvim's features.
 Currently, the author is not aware of any package manager smaller than Paq.
 
 If you need backwards compatibility with Vim, consider using another package
-manager. Minpac for Vim8 or Vim-plug for Vim7.
+manager.
 
 
-## Vim-plug
+## Migrating from Vim-plug
 
 Vim-plug puts packages in it's own custom directory, you can see where calling:
 ```
@@ -41,7 +41,7 @@ Note that braces also enclose the name of the repository, options use an equals
 sign instead of a colon, and the keys don't need quotes.
 
 
-## Minpac
+## Migrating from Minpac
 
 Minpac also uses the packages feature (see `:h packages`),
 so migrating from Minpac to Paq should be straightforward.

@@ -1,10 +1,17 @@
-If you want to update your packages automatically every so often, you could use Lua to check the time on startup and if some period of time has passed, run `Paq.update()`.
+If you want to update your packages automatically every so often, you could use
+Lua to check the time on startup and if some period of time has passed, run
+`Paq.update()`.
 
-A rough draft would look like this:
+Here's a rough draft that stores the current time in a file, and compares it
+wit the current time on start-up:
 
 ```lua
 vim.cmd 'packadd! paq-nvim'
 local Paq = require('paq-nvim')
+
+-- Add your packages...
+Paq.paq 'alice/foo'
+Paq.paq 'bob/bar'
 
 -- One week in seconds
 local interval = 604800 
