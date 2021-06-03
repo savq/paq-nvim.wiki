@@ -1,3 +1,5 @@
+TODO: Update all the wiki (a lot of stuff is out of sync with the main repo) 
+
 Welcome to the paq-nvim wiki!
 
 This wiki shows things you can do with Lua and Neovim to extend Paq's
