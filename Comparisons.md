@@ -53,21 +53,21 @@ information.
 
 In your config, what you would write in a Vim-script file like this:
 ```vim
-    " VimL + Plug
-    call plug#begin('~/.vim/plugged')
+" VimL + Plug
+call plug#begin('~/.vim/plugged')
 
-    Plug 'neoclide/coc.nvim', {'branch':'release'}
+Plug 'neoclide/coc.nvim', {'branch':'release'}
 
-    call plug#end()
+call plug#end()
 ```
 
 Would be written in a lua file like this:
 ```lua
-    -- Lua + Paq
-    require'paq-nvim' {
-        'paq-nvim';
-        {'neoclide/coc.nvim', branch='release'};
-    }
+-- Lua + Paq
+require 'paq-nvim' {
+    'paq-nvim';
+    {'neoclide/coc.nvim', branch='release'};
+}
 ```
 
 Note that Paq takes a single list instead of multiple `Plug` calls,
