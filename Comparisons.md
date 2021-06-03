@@ -8,7 +8,7 @@ There are many Neovim package managers out there. For brevity's sake, Only the
 two most commonly used Neovim package managers are listed here.
 
 
-# Packer.nvim
+## Packer.nvim
 
 [Packer.nvim](https://github.com/wbthomason/packer.nvim) is another package
 manager written in Lua. It provides extensive configuration options for lazy
@@ -74,4 +74,3 @@ Note that Paq takes a single list instead of multiple `Plug` calls,
 braces also enclose the name of the repository,
 options use an equals sign instead of a colon,
 and the keys don't need quotes.
-
