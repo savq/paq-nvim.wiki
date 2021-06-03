@@ -1,13 +1,9 @@
-TODO: Update all the wiki (a lot of stuff is out of sync with the main repo) 
-
 Welcome to the paq-nvim wiki!
 
 This wiki shows things you can do with Lua and Neovim to extend Paq's
 functionality, and to show things that aren't strictly related to the usage of
 Paq, and therefore aren't included in the main docs (`:h paq-nvim`).
 
-
-## How-tos
 
 * [Migrate from other package managers to Paq](Migration)
 * [Update packages automatically and periodically](Automatic-updates)
@@ -38,3 +34,12 @@ has a growing list of plugins, some of which use Neovim specific features.
 
 ## TODOs
 - Add section on lazy loading using autocmds (when [Lua autocmds](https://github.com/neovim/neovim/pull/12378) gets merged)
+
+
+
+
+## Related documentation
+
+- [libuv 1.x docs](http://docs.libuv.org/en/v1.x/)
+- [luv docs](https://github.com/luvit/luv/blob/master/docs.md)
+- [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)

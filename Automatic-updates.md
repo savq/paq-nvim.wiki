@@ -6,15 +6,15 @@ Here's a rough draft that stores the current time in a file, and compares it
 wit the current time on start-up:
 
 ```lua
-vim.cmd 'packadd! paq-nvim'
-local Paq = require('paq-nvim')
-
--- Add your packages...
-Paq.paq 'alice/foo'
-Paq.paq 'bob/bar'
-
 -- One week in seconds
 local interval = 604800 
+
+-- Require paq with your packages
+local paq = require('paq-nvim') {
+    'alice/foo';
+    'bob/bar';
+    -- etc.
+}
 
 -- Create a new timestamp, os.time returns the current UNIX epoch time
 local new_time = os.time()
@@ -25,7 +25,7 @@ local prev_time = time_file:read()
 
 if prev_time then
     if new_time >= prev_time + interval then
-        Paq.update()
+        paq.update()
         -- Write new timestamp in file
         time_file:write(new_time)
     end
