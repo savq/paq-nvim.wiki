@@ -4,8 +4,8 @@ Paq is very limited in scope. If you think Paq doesn't have all the features
 you need or if you need Vim 8 compatibility, consider trying other package
 managers.
 
-There are many Neovim package managers out there. For brevity's sake, Only the
-two most commonly used Neovim package managers are listed here.
+There are many Neovim package managers out there. For brevity's sake, only the
+two most commonly used are listed here.
 
 
 ## Packer.nvim
