@@ -66,7 +66,7 @@ call plug#end()
 Would be written in a lua file like this:
 ```lua
 -- Lua + Paq
-require 'paq' {
+require 'paq-nvim' {
     'paq-nvim';
     {'neoclide/coc.nvim', branch='release'};
 }
