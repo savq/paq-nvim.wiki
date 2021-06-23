@@ -18,7 +18,7 @@ in other (Neo)vim package managers.
 Packer uses Lua to add better package management features, whereas Paq is more
 about removing the cruft from previous Vim package managers.
 
-Another —more concrete— difference is that Paq works with Neovim 0.4 (stable),
+Another—more concrete—difference is that Paq works with Neovim 0.4 (stable),
 while Packer requires Neovim 0.5.
 
 If you only use your package manager for cloning things from GitHub, both Paq
@@ -32,7 +32,7 @@ is a better alternative for you.
 8 manager for a while. Paq was inspired by Vim-plug but _feature parity is not
 an objective._ In fact, one of the original motivations for writing Paq was the
 fact that Vim-plug provides too many ways to do certain operations. Vim-plug
-has five different ways to do concurrent installs, that might or might not work
+has five different ways to do concurrent installs, that may or may not work
 depending on your Vim version. Paq has only one that is _always_ supported by
 Neovim.
 
@@ -41,15 +41,17 @@ configuration in Lua, Vim-plug is a better alternative for you.
 
 ### Migrating from Vim-plug
 
+You can move your packages manually, or reinstall them with Paq. Both Vim-plug
+and Paq handle packages as git repositories, so there shouldn't be any issues.
+
 Vim-plug puts packages in it's own custom directory, you can see where calling:
 ```vim
-    :echo stdpath('data') .. '/plugged'
+:echo stdpath('data') .. '/plugged'
 ```
-If you have a lot of packages, you can move them manually. Both Vim-plug and
-Paq handle packages as git repositories, so there shouldn't be any issues.
-You will have to split your packages into the `start` and `opt` directories,
-Paq can't do that for you. See `:h paq-directory` and `:h packages` for more
-information.
+
+If you decide to move your packages manually, you'll have to split your packages
+into the `start` and `opt` directories, Paq can't do that for you.
+See `:h paq-directory` and `:h packages` for more information.
 
 In your config, what you would write in a Vim-script file like this:
 ```vim
@@ -64,7 +66,7 @@ call plug#end()
 Would be written in a lua file like this:
 ```lua
 -- Lua + Paq
-require 'paq-nvim' {
+require 'paq' {
     'paq-nvim';
     {'neoclide/coc.nvim', branch='release'};
 }
