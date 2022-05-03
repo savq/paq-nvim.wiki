@@ -18,9 +18,6 @@ in other (Neo)vim package managers.
 Packer uses Lua to add better package management features, whereas Paq is more
 about removing the cruft from previous Vim package managers.
 
-Another—more concrete—difference is that Paq works with Neovim 0.4 (stable),
-while Packer requires Neovim 0.5.
-
 If you only use your package manager for cloning things from GitHub, both Paq
 and Packer will work fine. If you need specific configuration options, Packer
 is a better alternative for you.
