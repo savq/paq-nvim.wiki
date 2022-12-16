@@ -28,8 +28,3 @@ emphasize that it is using the built-in packages feature.
 - [libuv 1.x docs](http://docs.libuv.org/en/v1.x/)
 - [luv docs](https://github.com/luvit/luv/blob/master/docs.md)
 - [Lua 5.1 Reference Manual](https://www.lua.org/manual/5.1/)
-
-
-## TODOs
-- Add section on lazy loading using autocmds (when [Lua autocmds](https://github.com/neovim/neovim/pull/12378) gets merged)
-
